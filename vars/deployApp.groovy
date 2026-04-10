@@ -19,4 +19,4 @@ def call(Map config) {
 
     echo " Deploy completed in namespace ${namespace}"
 }
-``
+
